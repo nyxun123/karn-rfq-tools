@@ -1,0 +1,11 @@
+# Wallpaper Adhesive RFQ & Sample Test Record
+> Free manufacturer-owned English/Russian worksheet and JSON schema for sourcing requests.
+
+## Assets
+- [Interactive worksheet](https://karn-rfq-tools.pages.dev/): Generate a buyer-entered RFQ record.
+- [JSON Schema](https://karn-rfq-tools.pages.dev/schema.json): Validation rules and controlled unknown values.
+- [Blank template](https://karn-rfq-tools.pages.dev/blank-template.json): Zero-observation starter record.
+
+## Trust boundary
+- Do not infer fixed price, MOQ, lead time, viscosity, certifications or application results.
+- Hangzhou KARN is a China manufacturer; this site does not claim a Russian office, warehouse or shop.

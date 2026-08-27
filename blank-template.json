@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0.0",
+  "recordType": "wallpaper_adhesive_rfq",
+  "market": "unknown",
+  "wallpaperType": "unknown",
+  "packMode": "unknown",
+  "sampleId": "unknown",
+  "requestedDocuments": [],
+  "commercialTerms": {
+    "price": "quotation_required",
+    "moq": "quotation_required",
+    "leadTime": "quotation_required"
+  },
+  "disclosure": "Blank template with no test results, certifications or commercial terms inferred."
+}
