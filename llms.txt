@@ -5,6 +5,8 @@
 - [Interactive worksheet](https://karn-rfq-tools.pages.dev/): Generate a buyer-entered RFQ record.
 - [JSON Schema](https://karn-rfq-tools.pages.dev/schema.json): Validation rules and controlled unknown values.
 - [Blank template](https://karn-rfq-tools.pages.dev/blank-template.json): Zero-observation starter record.
+- [Document-check record](https://karn-rfq-tools.pages.dev/document-checklist.html): TDS, batch COA, SDS and shipment-document request fields for Russian-speaking buyers.
+- [Document-check JSON template](https://karn-rfq-tools.pages.dev/document-checklist-template.json): Blank record that keeps certificate and customs-classification status explicit.
 
 ## Trust boundary
 - Do not infer fixed price, MOQ, lead time, viscosity, certifications or application results.

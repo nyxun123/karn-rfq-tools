@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TDS и COA для обойного клея: проверочный чек-лист | KARN Tools</title>
+<meta name="description" content="Русский проверочный чек-лист TDS, MSDS, COA и отгрузочных документов для запроса по порошковому обойному клею.">
+<link rel="canonical" href="https://karn-rfq-tools.pages.dev/document-checklist.html"><meta name="robots" content="index,follow">
+<meta property="og:type" content="article"><meta property="og:title" content="TDS и COA для обойного клея: проверочный чек-лист"><meta property="og:url" content="https://karn-rfq-tools.pages.dev/document-checklist.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Wallpaper Adhesive Document Check Record","applicationCategory":"BusinessApplication","operatingSystem":"Any","inLanguage":["ru","en"],"isAccessibleForFree":true,"author":{"@type":"Organization","name":"Hangzhou KARN New Building Materials Co., Ltd.","url":"https://kn-wallpaperglue.com/ru/"},"url":"https://karn-rfq-tools.pages.dev/document-checklist.html"}</script>
+<style>body{margin:0;background:#f8fafc;color:#0f172a;font:16px/1.6 system-ui,sans-serif}main{max-width:920px;margin:auto;padding:42px 20px 64px}section{background:#fff;border:1px solid #dbe3ee;border-radius:18px;padding:28px;box-shadow:0 8px 30px #0f172a0d}h1{line-height:1.15}h2{margin-top:30px}p,li{color:#475569}a{color:#065f46;font-weight:650}.note{padding:18px;border-left:4px solid #065f46;background:#f0fdf4}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}label{display:grid;gap:6px;font-weight:650}input,textarea{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;box-sizing:border-box}button{margin-top:14px;padding:11px 16px;border:0;border-radius:9px;background:#065f46;color:#fff;font-weight:700;cursor:pointer}pre{white-space:pre-wrap;word-break:break-word;background:#0f172a;color:#e2e8f0;padding:16px;border-radius:12px;min-height:80px}.meta{font-size:14px;color:#64748b}</style>
+</head><body><main><section>
+<p class="meta">KARN · open buyer tool</p>
+<h1>TDS и COA для обойного клея: проверочный чек-лист</h1>
+<p class="note">Короткий ответ: для сырья и готового порошкового обойного клея TDS и COA выполняют разные функции. TDS описывает согласованный продукт и способ применения; COA относится к конкретной партии. Один документ не заменяет другой, а отсутствие номера партии нельзя компенсировать рекламным описанием.</p>
+
+<h2>Что запросить до сравнения образцов</h2>
+<ul><li><strong>TDS или эквивалентный технический лист:</strong> идентификация продукта, назначение, метод приготовления и границы применения.</li><li><strong>COA конкретной партии:</strong> номер партии, дата и согласованные показатели с методом или ссылкой на метод, если он предусмотрен.</li><li><strong>MSDS/SDS:</strong> актуальная версия для обращения и перевозки, когда она требуется применимыми правилами.</li><li><strong>Отгрузочные документы:</strong> упаковочный лист, маркировка и инвойс проверяются отдельно от технических документов.</li></ul>
+<p>Код ТН ВЭД, классификацию и импортные требования подтверждает брокер или компетентный специалист для конкретного товара и направления. Этот инструмент не назначает код и не обещает допуск на рынок.</p>
+
+<h2>Сформировать запись для запроса</h2>
+<form id="record"><div class="grid"><label>Sample / product ID<input name="sampleId" placeholder="unknown if not assigned"></label><label>Batch number<input name="batchNumber" placeholder="unknown if not supplied"></label><label>Destination market<input name="market" placeholder="Russia / CIS / other"></label></div><label>Documents requested<textarea name="documents" rows="2" placeholder="TDS, batch COA, SDS, packing list"></textarea></label><label>Broker / customs note<textarea name="customs" rows="2" placeholder="unknown until confirmed by broker"></textarea></label><button type="submit">Generate JSON record</button></form><pre id="output" aria-live="polite">Known fields are recorded. Unknown fields remain explicit.</pre>
+
+<h2>Проверка согласованности</h2>
+<p>Сопоставляйте название продукта, редакцию документа, образец и номер партии. Если TDS относится к одной формуле, а COA — к другой партии или не содержит идентификатора, запросите уточнение до того, как делать выводы о соответствии. Результат образца также не должен подменять COA для последующей поставки.</p>
+<p>Подробный русскоязычный материал KARN о <a href="https://kn-wallpaperglue.com/ru/solutions/samples-tds-msds-coa-wallpaper-glue-russia/" rel="noopener">образцах, TDS, MSDS и COA для обойного клея</a> объясняет, какие поля следует согласовать с поставщиком и брокером.</p>
+
+<h2>Границы материала</h2>
+<p>Инструмент не создаёт TDS, COA, сертификат, паспорт безопасности, декларацию или таможенную классификацию. Он фиксирует только введённые покупателем поля и явно сохраняет неизвестные значения.</p>
+<p class="meta">Это ресурс производителя Hangzhou KARN New Building Materials Co., Ltd., подготовленный с ИИ-редактурой; он не является независимой сертификацией, лабораторным заключением или юридической консультацией.</p>
+<p><a href="/">Вернуться к RFQ и sample-test record</a> · <a href="/document-checklist-template.json">Скачать пустой JSON-шаблон</a></p>
+</section></main><script>document.getElementById('record').addEventListener('submit',function(e){e.preventDefault();const f=new FormData(e.currentTarget);const value=n=>String(f.get(n)||'').trim()||'unknown';const list=n=>value(n)==='unknown'?['unknown']:value(n).split(',').map(x=>x.trim()).filter(Boolean);const record={schemaVersion:'1.0.0',recordType:'wallpaper_adhesive_document_check',sampleId:value('sampleId'),batchNumber:value('batchNumber'),market:value('market'),requestedDocuments:list('documents'),brokerOrCustomsNote:value('customs'),classification:'broker_confirmation_required',disclosure:'Buyer-entered record; no document, certificate, test result or customs classification inferred.'};document.getElementById('output').textContent=JSON.stringify(record,null,2)});</script></body></html>

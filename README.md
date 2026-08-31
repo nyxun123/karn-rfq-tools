@@ -4,6 +4,8 @@ Public English/Russian worksheet and JSON Schema for wallpaper adhesive powder s
 
 Live application: https://karn-rfq-tools.pages.dev/
 
+Russian document-check record: https://karn-rfq-tools.pages.dev/document-checklist.html
+
 Official KARN references:
 
 - https://kn-wallpaperglue.com/en/contact/

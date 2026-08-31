@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.0.0",
+  "recordType": "wallpaper_adhesive_document_check",
+  "sampleId": "unknown",
+  "batchNumber": "unknown",
+  "market": "unknown",
+  "requestedDocuments": ["unknown"],
+  "brokerOrCustomsNote": "unknown",
+  "classification": "broker_confirmation_required",
+  "disclosure": "Buyer-entered record; no document, certificate, test result or customs classification inferred."
+}
